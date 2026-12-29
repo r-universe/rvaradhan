@@ -2,6 +2,45 @@
 	path = .registry
 	url = https://github.com/rvaradhan/rvaradhan.r-universe.dev
 	branch = HEAD
+[submodule "BB"]
+	path = BB
+	url = https://github.com/cran/BB
+[submodule "DSBayes"]
+	path = DSBayes
+	url = https://github.com/cran/DSBayes
+[submodule "FastHamming"]
+	path = FastHamming
+	url = https://github.com/cran/FastHamming
+[submodule "SQUAREM"]
+	path = SQUAREM
+	url = https://github.com/cran/SQUAREM
+[submodule "alabama"]
+	path = alabama
+	url = https://github.com/cran/alabama
+[submodule "anoint"]
+	path = anoint
+	url = https://github.com/cran/anoint
+[submodule "condMVNorm"]
+	path = condMVNorm
+	url = https://github.com/cran/condMVNorm
+[submodule "crrstep"]
+	path = crrstep
+	url = https://github.com/cran/crrstep
+[submodule "dfoptim"]
+	path = dfoptim
+	url = https://github.com/cran/dfoptim
+[submodule "features"]
+	path = features
+	url = https://github.com/cran/features
+[submodule "hpsreg"]
+	path = hpsreg
+	url = https://github.com/cran/hpsreg
+[submodule "resilience"]
+	path = resilience
+	url = https://github.com/cran/resilience
 [submodule "safequad"]
 	path = safequad
 	url = https://github.com/rvaradhan/safequad
+[submodule "turboEM"]
+	path = turboEM
+	url = https://github.com/cran/turboEM
